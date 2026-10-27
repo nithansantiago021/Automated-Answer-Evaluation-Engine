@@ -1,0 +1,9 @@
+pytest
+pytesseract
+PyMuPDF
+Pillow
+ollama
+numpy
+pandas
+sentence-transformers
+streamlit
