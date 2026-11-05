@@ -1,8 +1,11 @@
+# Environment & Keys
+.env
+*.env
+
+# Python & Virtual Environments
 .venv/
+venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-*.jpg
-*.jpeg
-*.png
-*.pdf
+opencode.json

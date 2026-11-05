@@ -2,8 +2,10 @@ pytest
 pytesseract
 PyMuPDF
 Pillow
+groq
 ollama
 numpy
 pandas
+sympy
 sentence-transformers
 streamlit

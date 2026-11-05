@@ -58,3 +58,17 @@ def test_end_to_end_pipeline_with_csv():
             
     finally:
         os.unlink(csv_path)
+
+
+def test_zero_shot_feedback_without_reference():
+    """Feedback generation should accept the zero-shot fallback flag without a reference"""
+    feedback = feedback_llm.generate_feedback(
+        student_score=None,
+        student_answer="Plants use sunlight to make food.",
+        awarded_marks=None,
+        max_marks=5.0,
+        has_reference=False,
+        scoring_mode="zero_shot_llm",
+    )
+    assert isinstance(feedback, str)
+    assert len(feedback) > 0
