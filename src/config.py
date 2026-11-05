@@ -62,7 +62,7 @@ GRADE_PROFILES = {
     'senior': {
         'key': 'senior',
         'label': 'Senior / Competitive',
-        'class_band': 'Class 11-12 / UPSC',
+        'class_band': 'Class 11-12',
         'classes': (11, 12),
         'keyword_threshold': 75.0,
         'word_count_tolerance': 0.0,
@@ -103,7 +103,7 @@ def resolve_grade_profile(selected_class=None):
     if not text:
         return None
 
-    if 'upsc' in text or 'competitive' in text:
+    if 'competitive' in text:
         return copy.deepcopy(GRADE_PROFILES['senior'])
 
     for match in re.findall(r'\d+', text):

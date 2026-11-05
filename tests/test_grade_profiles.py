@@ -10,7 +10,6 @@ def test_grade_profile_resolution():
     assert config.resolve_grade_profile('Class 10')['key'] == 'secondary'
     assert config.resolve_grade_profile('Class 11')['key'] == 'senior'
     assert config.resolve_grade_profile('Class 12')['key'] == 'senior'
-    assert config.resolve_grade_profile('UPSC')['key'] == 'senior'
     assert config.resolve_grade_profile(None) is None
 
     assert config.resolve_grade_profile('Class 6')['keyword_threshold'] == 45.0
@@ -172,5 +171,5 @@ def test_generate_feedback_passes_grade_persona_to_llm(monkeypatch):
     assert 'encouraging middle-school teacher' in junior_prompt
     assert 'strict senior examiner' in senior_prompt
     assert 'Class 6-8' in junior_prompt
-    assert 'Class 11-12 / UPSC' in senior_prompt
+    assert 'Class 11-12' in senior_prompt
     assert 'technical, formal, academic language' in senior_prompt.lower()
