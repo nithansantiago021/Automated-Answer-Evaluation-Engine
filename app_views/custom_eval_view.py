@@ -20,23 +20,6 @@ def format_question_option(question_no: str, question_text: str, limit: int = 10
     return data_loader.format_question_option(question_no, question_text, limit=limit)
 
 
-def _question_reference(question: Dict) -> str:
-    """Safely extracts reference answer text."""
-    return (
-        question.get('reference_answer')
-        or question.get('reference_ans')
-        or question.get('reference')
-        or ''
-    )
-
-
-def _question_keywords(question) -> str:
-    """Safely extracts keyword text strings."""
-    if isinstance(question, dict):
-        return question.get('keywords') or question.get('key_words') or ''
-    return question or ''
-
-
 def _stage_uploaded_file(uploaded_file) -> str:
     """Persists uploaded Streamlit file bytes to a temporary disk path."""
     suffix = os.path.splitext(getattr(uploaded_file, 'name', ''))[1]

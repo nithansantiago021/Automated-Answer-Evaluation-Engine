@@ -2,7 +2,7 @@ import json, logging, os, re
 from typing import List
 
 logger = logging.getLogger(__name__)
-DEFAULT_MODEL_NAME = 'qwen-2.5-32b'
+DEFAULT_MODEL_NAME = 'qwen3.8-27b'
 OLLAMA_MODELS = ['qwen2.5-coder:7b', 'llama3.2:3b', 'llama3.2', 'llama2']
 
 def _build_prompt(zero_shot: bool, score_percent: float, marks_info: str,

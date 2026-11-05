@@ -5,11 +5,14 @@ from typing import Dict, List, Optional
 
 ROOT_DIR = os.path.dirname(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 DEFAULT_SAMPLE_DIR = os.path.join(ROOT_DIR, 'sample_data')
+
 CANONICAL_COLUMNS = (
     'question_no', 'question_text', 'max_marks', 'reference_answer',
     'keywords', 'subject_type', 'required_diagram_labels',
 )
+
 COLUMN_ALIASES = {
     'question_no': {'q_no', 'qno', 'q_number', 'question_no', 'question_number',
                     'question_id', 'questionno', 'q', 'no', 'number', 's_no',
