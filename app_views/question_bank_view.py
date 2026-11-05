@@ -31,20 +31,6 @@ def _as_question_map(questions) -> Dict[str, Dict]:
     return result
 
 
-def _distribute_text(text: str, question_ids: List[str]) -> Dict[str, str]:
-    words = text.split()
-    if not words or not question_ids:
-        return {qid: '' for qid in question_ids}
-
-    chunk_size = math.ceil(len(words) / len(question_ids))
-    result = {}
-    for index, qid in enumerate(question_ids):
-        start = index * chunk_size
-        end = start + chunk_size if index < len(question_ids) - 1 else len(words)
-        result[qid] = ' '.join(words[start:end]).strip()
-    return result
-
-
 def build_question_text_map(page_texts, questions, mode: str,
                             selected_qid: Optional[str] = None,
                             question_blocks: Optional[Dict[str, str]] = None) -> Dict[str, str]:
