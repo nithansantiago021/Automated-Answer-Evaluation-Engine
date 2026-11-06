@@ -126,7 +126,7 @@ streamlit run app.py
     
 ##### Demo:
 
-![Task OCR Demo](assest/demo.gif)
+![Task OCR Demo](assest/demo_1.gif)
 
 #### Step 3: Evaluate Using Custom Mode (Ad-Hoc Testing)
 
@@ -144,3 +144,7 @@ streamlit run app.py
 4) Click Evaluate Custom Answer.
 
 5) View the zero-shot/rubric feedback breakdown and extracted text!
+
+##### Demo:
+
+![Task OCR Demo](assest/demo_2.gif)
