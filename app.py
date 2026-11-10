@@ -1,5 +1,6 @@
 import streamlit as st
 
+from app_views.architecture_view import render_architecture_mode
 from app_views.custom_eval_view import render_custom_evaluation_mode
 from app_views.evaluation_view import render_evaluation
 from app_views.question_bank_view import (
@@ -10,7 +11,8 @@ from app_views.question_bank_view import (
 
 NAVIGATION = {
     "Question Bank Mode": render_question_bank_mode,
-    "Custom Evaluation (Ad-Hoc Testing)": render_custom_evaluation_mode,
+    "Custom Sandbox Mode": render_custom_evaluation_mode,
+    "🏗️ Architecture & System Flow": render_architecture_mode,
 }
 
 __all__ = ['ALL_QUESTIONS', 'build_question_text_map', 'render_evaluation']
