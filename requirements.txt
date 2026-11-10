@@ -1,8 +1,11 @@
 # Testing & Utilities
 pytest>=8.0.0
+python-dotenv>=1.0.0
 
 # Document Processing & Computer Vision
 pytesseract>=0.3.10
+easyocr>=1.7.0
+paddleocr>=2.7.0
 PyMuPDF>=1.23.0
 Pillow>=10.0.0
 numpy>=1.24.0
@@ -15,6 +18,7 @@ sentence-transformers>=2.5.0
 # Analytics, Math & Evaluation
 pandas>=2.0.0
 sympy>=1.12
+rapidfuzz>=3.0.0
 
 # Application UI
 streamlit>=1.32.0
